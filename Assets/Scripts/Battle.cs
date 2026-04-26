@@ -32,6 +32,7 @@ public class Battle : MonoBehaviour
             {
                 Debug.Log($"<color={Constants.ANNOUNCER_COLOR}>Attempting to merge cards:</color> <color=cyan>{CardsToMerge[0].Move.Name}</color> <color={Constants.ANNOUNCER_COLOR}>and</color> <color=cyan>{CardsToMerge[1].Move.Name}</color>");
                 var mergedMove = MoveMerger.MergeCards(CardsToMerge[0],CardsToMerge[1]);
+                TurnManager.instance.spawnCard(mergedMove);
                 if (mergedMove != null)
                 {
                     Debug.Log($"<color={Constants.ANNOUNCER_COLOR}>Merged Move Created:</color> <color=cyan>{mergedMove.Name}</color> with Power {mergedMove.Power}");

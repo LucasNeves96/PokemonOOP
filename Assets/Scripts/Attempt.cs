@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class Attempt : IAttempt
 {
@@ -9,7 +10,6 @@ public class Attempt : IAttempt
     public IEffect onMiss;
     public IEffect afterEffect;
     public ICondition<ActionContext> accuracyCheck;
-
     public Attempt(string animation_placeholder, ICondition<ActionContext> accuracyCheck, IEffect onHit, IEffect onMiss = null, IEffect afterEffect = null)
     {
         this.animation_placeholder = animation_placeholder;
@@ -32,5 +32,10 @@ public class Attempt : IAttempt
                 onMiss.Apply(actionContext);
             }
         }
+    }
+
+    IEnumerable<IAttempt> IAttempt.GetSubAttempts()
+    {
+        return new List<IAttempt>() { this };
     }
 }
