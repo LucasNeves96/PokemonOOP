@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "PlayerActions",
+    "maps": [
+        {
+            "name": "CardActions",
+            "id": "7d27cc3e-3332-4090-8a46-cb176dc2f4c2",
+            "actions": [
+                {
+                    "name": "Click",
+                    "type": "Button",
+                    "id": "8ddb2ed6-014b-489e-8260-dca7078701f9",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "dd5ff2b6-1f57-4385-bc42-24533001b674",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "Press(pressPoint=0.2,behavior=1)",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
